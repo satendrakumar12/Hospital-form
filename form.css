@@ -1,0 +1,11 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background: rgba(185, 146, 19, 0.667);
+}
+h2{
+    background-color: rgba(0, 0, 255, 0.559);
+}
